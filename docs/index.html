@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="PassionSR: Post-Training Quantization with Adaptive Scale in One-Step Diffusion based Image Super-Resolution">
+  <meta property="og:title" content="PassionSR"/>
+  <meta property="og:description" content="Post-Training Quantization with Adaptive Scale in One-Step Diffusion based Image Super-Resolution"/>
+  <meta property="og:url" content="https://libozhu.com/PassionSR/"/>
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/images/Passion_title_compressed.png" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+
+  <meta name="twitter:title" content="PassionSR">
+  <meta name="twitter:description" content="Post-Training Quantization with Adaptive Scale in One-Step Diffusion based Image Super-Resolution">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/Passion_title_compressed.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="Diffusion, Image Super-Resolution, Post-Training Quantization,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>PassionSR</title>
+  <link rel="canonical" href="https://libozhu.com/PassionSR/">
+  <link rel="icon" type="image/x-icon" href="static/images/PassionSR.ico">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+</head>
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">PassionSR: Post-Training Quantization <br> with Adaptive Scale in One-Step <br> Diffusion based Image Super-Resolution</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- Paper authors -->
+              <span class="author-block">
+                <a href="https://github.com/LiBoZhu030073" target="_blank">LiBo Zhu<sup>1</sup></a>,</span>
+                <span class="author-block">
+                  <a href="https://github.com/JianzeLi-114" target="_blank">Jianze Li<sup>1</sup></a>,</span>
+                  <span class="author-block">
+                    <a href="https://htqin.github.io/" target="_blank">Haotong Qin<sup>2</sup></a><sup>&dagger;</sup>,</span>
+                  <span class="author-block">
+                    <a href="https://fenglinglwb.github.io/" target="_blank">Wenbo Li<sup>3</sup></a>,</span>
+                  <span class="author-block">
+                    <a href="http://yulunzhang.com/" target="_blank">Yulun Zhang<sup>1</sup></a><sup>&dagger;</sup>,</span>
+                  <span class="author-block">
+                    <a href="https://www.guoyongcs.com/" target="_blank">Yong Guo<sup>4</sup></a>,</span>
+                  <span class="author-block">
+                    <a href="https://scholar.google.com/citations?user=yDEavdMAAAAJ" target="_blank">Xiaokang Yang<sup>1</sup></a>
+                  </span>
+                  </div>
+
+                  <div class="is-size-5 publication-institutions">
+                    <!-- Institutions -->
+                    <span class="institution-block">
+                      <sup>1</sup>Shanghai Jiao Tong University,
+                      <sup>2</sup>ETH Zurich, <br>
+                      <sup>3</sup>Max Planck Institute for Informatics,
+                      <sup>4</sup>Chinese University of Hong Kong Co., Ltd
+                    </span>
+                    <span class="eql-cntrb">
+                      <small><br><sup>&dagger;</sup>Indicates Corresponding Authors. </small>
+                    </span>
+                    <!-- <span class="eql-cntrb">
+                      <small><br><sup>*</sup>Indicates Equal Contribution. </small> <small><sup>&dagger;</sup>Indicates
+                        Corresponding Authors. </small>
+                    </span> -->
+                  </div>
+
+                  <div class="column has-text-centered">
+                    <div class="publication-links">
+                         <!-- Arxiv PDF link -->
+                      <span class="link-block">
+                        <a href="https://arxiv.org/pdf/2411.17106.pdf" target="_blank"
+                        class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Paper</span>
+                      </a>
+                    </span>
+
+                    <!-- Supplementary PDF link -->
+                    <span class="link-block">
+                      <a href="https://github.com/libozhu03/PassionSR/releases/download/v.0.0.1/supp.pdf" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Supplementary</span>
+                    </a>
+                  </span>
+
+                  <!-- Github link -->
+                  <span class="link-block">
+                    <a href="https://github.com/libozhu03/PassionSR" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- ArXiv abstract Link -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2411.17106" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+
+                <div class="publication-links">
+                <!-- Visual Results link -->
+                <span class="link-block">
+                  <a href="https://sjtueducn-my.sharepoint.com/:f:/g/personal/2814436848-zlb_sjtu_edu_cn/EhotaDEaaAxKh32w0sK5tb8Bw2gtcO57YJn6DqPRvwWQwQ?e=q1Lf8e" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-images"></i>
+                  </span>
+                  <span>Visual Results</span>
+                  </a>
+                </span>
+
+                <!-- Pretrained Models link -->
+                <span class="link-block">
+                  <a href="https://sjtueducn-my.sharepoint.com/:f:/g/personal/2814436848-zlb_sjtu_edu_cn/Es0NSYgpZUtIoc9KWf5Dp2IBvUbZVUPOgRLTGfRQ1hIKNw?e=NzQcti" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-archive"></i>
+                  </span>
+                  <span>Pretrained Models</span>
+                  </a>
+                </span>
+              </div>
+
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Image comparisons use local assets from the paper and code repository. -->
+<section class="section hero is-light" aria-labelledby="comparisons-heading">
+  <div class="container is-max-desktop">
+    <h2 id="comparisons-heading" class="title is-3 has-text-centered">Super-Resolution (×4)</h2>
+    <div class="comparison-grid">
+      <figure class="comparison-card">
+        <div class="image-comparison" style="--split: 50%">
+          <img class="comparison-output" src="static/images/comparisons/canon-032-output.png" alt="PassionSR 8-bit restoration of Canon 032" width="300" height="200">
+          <img class="comparison-input" src="static/images/comparisons/canon-032-input.png" alt="Low-resolution input for Canon 032" width="300" height="200">
+          <span class="comparison-label comparison-label-input">Input</span>
+          <span class="comparison-label comparison-label-output">PassionSR (8-bit)</span>
+          <span class="comparison-divider" aria-hidden="true"></span>
+        </div>
+        <input class="comparison-slider" type="range" min="0" max="100" value="50" aria-label="Compare input and PassionSR for Canon 032" aria-valuetext="50% input visible">
+        <figcaption>Canon 032</figcaption>
+      </figure>
+      <figure class="comparison-card">
+        <div class="image-comparison" style="--split: 50%">
+          <img class="comparison-output" src="static/images/comparisons/nikon-049-output.png" alt="PassionSR 8-bit restoration of Nikon 049" width="300" height="200">
+          <img class="comparison-input" src="static/images/comparisons/nikon-049-input.png" alt="Low-resolution input for Nikon 049" width="300" height="200">
+          <span class="comparison-label comparison-label-input">Input</span>
+          <span class="comparison-label comparison-label-output">PassionSR (8-bit)</span>
+          <span class="comparison-divider" aria-hidden="true"></span>
+        </div>
+        <input class="comparison-slider" type="range" min="0" max="100" value="50" aria-label="Compare input and PassionSR for Nikon 049" aria-valuetext="50% input visible">
+        <figcaption>Nikon 049</figcaption>
+      </figure>
+      <figure class="comparison-card">
+        <div class="image-comparison" style="--split: 50%">
+          <img class="comparison-output" src="static/images/comparisons/div2k-0891-output.png" alt="PassionSR 8-bit restoration of DIV2K 0891" width="300" height="200">
+          <img class="comparison-input" src="static/images/comparisons/div2k-0891-input.png" alt="Low-resolution input for DIV2K 0891" width="300" height="200">
+          <span class="comparison-label comparison-label-input">Input</span>
+          <span class="comparison-label comparison-label-output">PassionSR (8-bit)</span>
+          <span class="comparison-divider" aria-hidden="true"></span>
+        </div>
+        <input class="comparison-slider" type="range" min="0" max="100" value="50" aria-label="Compare input and PassionSR for DIV2K 0891" aria-valuetext="50% input visible">
+        <figcaption>DIV2K 0891</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Diffusion-based image super-resolution (SR) models have shown superior performance at the cost of multiple denoising steps. However, even though the denoising step has been reduced to one, they require high computational costs and storage requirements, making it difficult for deployment on hardware devices. To address these issues, we propose a novel post-training quantization approach with adaptive scale in one-step diffusion (OSD) image SR, PassionSR. First, we simplify OSD model to two core components, UNet and Variational Autoencoder (VAE) by removing the CLIPEncoder. Secondly, we propose Learnable Boundary Quantizer (LBQ) and Learnable Equivalent Transformation (LET) to optimize the quantization process and manipulate activation distributions for better quantization. Finally, we design a Distributed Quantization Calibration (DQC) strategy that stabilizes the training of quantized parameters for rapid convergence. Comprehensive experiments demonstrate that PassionSR with 8-bit and 6-bit obtains comparable visual results with full-precision model. Moreover, our PassionSR achieves significant advantages over recent leading low-bit quantization methods for image SR.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<!-- Method Section-->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-five-sixths">
+        <h2 class="title is-3 has-text-left">Method</h2>
+        <figure>
+          <img src="static/images/overview_compress_v2.png" alt="Overview of PassionSR">
+          <!-- <img data-src="static/images/overview_compress_v2.png" alt="Overview of PassionSR"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+          <figcaption class="title is-5">Overview of PassionSR</figcaption> -->
+        </figure>
+        <div class="content has-text-justified" style="margin-top: 1rem;">
+            <strong>Step 1:</strong> We simplify <a href="https://arxiv.org/pdf/2406.08177" target="_blank">OSEDiff</a> by removing the DAPE and CLIP encoder modules, resulting in a streamlined full-precision model named <em>PassionSR-FP</em>.
+            <strong>Step 2:</strong> Our quantizer includes two key trainable components: the <em>Learnable Boundary Quantizer (LBQ)</em> and the <em>Learnable Equivalent Transformation (LET)</em>, which enhance the expressiveness and adaptability of the quantization process.
+            <strong>Step 3:</strong> A distributed calibration strategy and a specially designed loss function are introduced to accelerate convergence and stabilize the quantization optimization.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- End Method Section-->
+
+  <!-- Results Section -->
+  <section class="section hero is-small">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-left">
+          <div class="column is-five-sixths">
+            <h2 class="title is-3">Results</h2>
+            <details>
+              <summary class="title is-5">Quantitative Comparisons (click to expand)</summary>
+              <div class="content">
+                <ul>
+                  <li class="title is-6">Results of UNet and Vae quantization in Table 2 from main paper. </li>
+                </ul>
+                <p class="has-text-centered">
+                  <img src="static/images/results_UNet_Vae.png" alt="Overview of PassionSR" style="width: 90%;">
+                  <!-- <img data-src="static/images/results_UNet_Vae.png"
+                       src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> -->
+                </p>
+                <ul>
+                  <li class="title is-6">Results of UNet-only quantization in Table 1 from supplementary material. </li>
+                </ul>
+                <p class="has-text-centered">
+                  <img src="static/images/results_UNet.png" alt="Overview of PassionSR" style="width: 90%;">
+                  <!-- <img data-src="static/images/results_UNet.png"
+                       src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> -->
+                </p>
+              </div>
+            </details>
+            <details open>
+              <summary class="title is-5">Visual Comparisons (click to expand)</summary>
+              <div class="content">
+                <ul>
+                  <li class="title is-6">Results of UNet and Vae quantization in Figure 6 from main paper. </li>
+                </ul>
+                <p class="has-text-centered">
+                  <img src="static/images/visual_UNet_Vae.png" alt="Overview of PassionSR" style="width: 90%;">
+                  <!-- <img data-src="static/images/visual_UNet_Vae.png"
+                       src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> -->
+                </p>
+                <ul>
+                  <li class="title is-6">Results of UNet-only quantization in Figure 3 from supplementary material. </li>
+                </ul>
+                <p class="has-text-centered">
+                  <img src="static/images/visual_UNet.png" alt="Overview of PassionSR" style="width: 90%;">
+                  <!-- <img data-src="static/images/visual_UNet.png"
+                       src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> -->
+                </p>
+                <ul>
+                  <li class="title is-6">More results of UNet and Vae quantization in Figure 1 from supplementary material. </li>
+                </ul>
+                <p class="has-text-centered">
+                  <img src="static/images/visual_UNet_Vae_more.png" alt="Overview of PassionSR" style="width: 90%;">
+                  <!-- <img data-src="static/images/visual_UNet_Vae_more.png"
+                       src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> -->
+                </p>
+
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Paper poster -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title">Poster</h2>
+      <iframe  title="PassionSR poster" loading="lazy" src="static/pdfs/PassionSR_poster.pdf" width="100%" height="550">
+          </iframe>
+      </div>
+    </div>
+  </section>
+<!--End paper poster -->
+
+<!-- PPT -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title">PowerPoint</h2>
+
+      <iframe  title="PassionSR presentation" loading="lazy" src="static/pdfs/PassionSR_official.pdf" width="100%" height="550">
+          </iframe>
+
+      </div>
+    </div>
+  </section>
+<!--End paper poster -->
+
+
+<section class="section hero is-small is-light">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-left">
+        <div class="column is-five-sixths">
+          <h2 class="title">BibTeX</h2>
+          <pre style="background-color: #ffffff; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; overflow-x: auto;">
+          @inproceedings{zhu2025passionsr,
+            title={{PassionSR}: Post-Training Quantization with Adaptive Scale in One-Step Diffusion based Image Super-Resolution},
+            author={Zhu, Libo and Li, Jianze and Qin, Haotong and Zhang, Yulun and Guo, Yong and Yang, Xiaokang},
+            booktitle={CVPR},
+            year={2025}
+          }
+          </pre>
+        </div>
+      </div>
+    </div>
+</section>
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
